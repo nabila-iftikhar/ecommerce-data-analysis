@@ -1,0 +1,521 @@
+order_id,order_date,customer_id,city,category,product,quantity,unit_price_pkr,amount_pkr,status
+ORD-0327,2025-01-01,CUST-096,Faisalabad,Electronics,Power Bank,1,19700,19700,Completed
+ORD-0148,2025-01-02,CUST-180,Faisalabad,Home,Wall Clock,1,19700,19700,Completed
+ORD-0160,2025-01-02,CUST-134,Faisalabad,Home,Wall Clock,1,19700,19700,Returned
+ORD-0229,2025-01-03,CUST-158,Faisalabad,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0454,2025-01-03,CUST-049,Rawalpindi,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0425,2025-01-06,CUST-147,Rawalpindi,Home,Table Lamp,1,19600,19600,Completed
+ORD-0473,2025-01-07,CUST-161,Islamabad,Sports,Water Bottle,1,3100,3100,Completed
+ORD-0422,2025-01-08,CUST-059,Islamabad,Sports,Yoga Mat,1,11600,11600,Completed
+ORD-0213,2025-01-09,CUST-121,Karachi,Beauty,Face Serum,2,23600,47200,Completed
+ORD-0058,2025-01-10,CUST-158,Faisalabad,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0131,2025-01-10,CUST-178,Faisalabad,Home,Table Lamp,1,19600,19600,Completed
+ORD-0467,2025-01-10,CUST-167,Islamabad,Fashion,Sneakers,1,7000,7000,Completed
+ORD-0518,2025-01-10,CUST-129,Faisalabad,Sports,Cricket Bat,1,1500,1500,Cancelled
+ORD-0211,2025-01-11,CUST-061,Multan,Beauty,Face Serum,1,23600,23600,Cancelled
+ORD-0046,2025-01-12,CUST-033,Karachi,Electronics,Bluetooth Speaker,1,1400,1400,Completed
+ORD-0073,2025-01-13,CUST-125,Multan,Fashion,Handbag,1,6500,6500,Completed
+ORD-0181,2025-01-14,CUST-091,Lahore,Electronics,Power Bank,2,19700,39400,Completed
+ORD-0204,2025-01-14,CUST-042,Multan,Fashion,Sneakers,2,7000,14000,Completed
+ORD-0305,2025-01-15,CUST-062,Multan,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0513,2025-01-15,CUST-086,Karachi,Fashion,Handbag,1,6500,6500,Completed
+ORD-0248,2025-01-16,CUST-054,Rawalpindi,Sports,Water Bottle,1,3100,3100,Cancelled
+ORD-0096,2025-01-18,CUST-004,Karachi,Sports,Dumbbells,1,1600,1600,Completed
+ORD-0423,2025-01-18,CUST-099,Multan,Fashion,Sneakers,3,7000,21000,Completed
+ORD-0258,2025-01-19,CUST-094,Islamabad,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0035,2025-01-20,CUST-104,Multan,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0403,2025-01-20,CUST-165,Faisalabad,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0228,2025-01-24,CUST-110,Islamabad,Fashion,Sunglasses,1,4300,4300,Cancelled
+ORD-0297,2025-01-24,CUST-173,Lahore,Home,Table Lamp,1,19600,19600,Completed
+ORD-0002,2025-01-25,CUST-057,Multan,Beauty,Hair Dryer,2,3000,6000,Completed
+ORD-0196,2025-01-26,CUST-100,Islamabad,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0408,2025-01-26,CUST-131,Karachi,Fashion,Sunglasses,1,4300,4300,Cancelled
+ORD-0013,2025-01-28,CUST-036,Multan,Sports,Water Bottle,1,3100,3100,Completed
+ORD-0411,2025-02-01,CUST-045,Lahore,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0442,2025-02-01,CUST-022,Karachi,Sports,Cricket Bat,2,1500,3000,Returned
+ORD-0471,2025-02-02,CUST-139,Rawalpindi,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0019,2025-02-03,CUST-062,Lahore,Electronics,Smart Watch,2,3600,7200,Completed
+ORD-0166,2025-02-03,CUST-176,Multan,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0514,2025-02-05,CUST-148,Multan,Fashion,Sunglasses,2,4300,8600,Completed
+ORD-0238,2025-02-07,CUST-164,Karachi,Fashion,Handbag,1,6500,6500,Completed
+ORD-0117,2025-02-08,CUST-041,Lahore,Home,Table Lamp,1,19600,19600,Returned
+ORD-0406,2025-02-08,CUST-081,Rawalpindi,Fashion,Sneakers,1,7000,7000,Completed
+ORD-0177,2025-02-10,CUST-070,Rawalpindi,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0199,2025-02-10,CUST-168,Multan,Beauty,Lipstick,1,14700,14700,Completed
+ORD-0022,2025-02-11,CUST-133,Rawalpindi,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0018,2025-02-12,CUST-001,Islamabad,Sports,Cricket Bat,1,1500,1500,Cancelled
+ORD-0260,2025-02-13,CUST-175,Islamabad,Sports,Yoga Mat,1,11600,11600,Completed
+ORD-0479,2025-02-13,CUST-122,Multan,Sports,Dumbbells,1,1600,1600,Cancelled
+ORD-0257,2025-02-14,CUST-173,Islamabad,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0501,2025-02-16,CUST-131,Islamabad,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0509,2025-02-16,CUST-096,Multan,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0194,2025-02-17,CUST-116,Lahore,Electronics,Bluetooth Speaker,3,1400,4200,Completed
+ORD-0202,2025-02-17,CUST-040,Multan,Electronics,Bluetooth Speaker,2,1400,2800,Completed
+ORD-0329,2025-02-17,CUST-173,Karachi,Beauty,Lipstick,1,14700,14700,Completed
+ORD-0314,2025-02-18,CUST-085,Karachi,Electronics,Power Bank,2,19700,39400,Completed
+ORD-0421,2025-02-19,CUST-043,Lahore,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0034,2025-02-20,CUST-041,Karachi,Electronics,Wireless Earbuds,2,17100,34200,Completed
+ORD-0345,2025-02-20,CUST-027,Islamabad,Electronics,Wireless Earbuds,1,17100,17100,Completed
+ORD-0390,2025-02-21,CUST-162,Lahore,Home,Wall Clock,1,19700,19700,Completed
+ORD-0055,2025-02-22,CUST-112,Rawalpindi,Electronics,Smart Watch,1,3600,3600,Cancelled
+ORD-0152,2025-02-22,CUST-114,Multan,Beauty,Lipstick,2,14700,29400,Completed
+ORD-0481,2025-02-22,CUST-055,Multan,Fashion,Sneakers,1,7000,7000,Completed
+ORD-0208,2025-02-23,CUST-014,Lahore,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0093,2025-02-24,CUST-117,Lahore,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0346,2025-02-24,CUST-099,Karachi,Electronics,Bluetooth Speaker,1,1400,1400,Cancelled
+ORD-0440,2025-02-26,CUST-104,Lahore,Beauty,Lipstick,1,14700,14700,Completed
+ORD-0325,2025-02-27,CUST-165,Lahore,Electronics,Wireless Earbuds,2,17100,34200,Completed
+ORD-0463,2025-02-27,CUST-089,Multan,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0466,2025-02-27,CUST-127,Rawalpindi,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0006,2025-02-28,CUST-018,Lahore,Electronics,Smart Watch,2,3600,7200,Completed
+ORD-0153,2025-02-28,CUST-092,Lahore,Electronics,Power Bank,1,19700,19700,Completed
+ORD-0061,2025-03-01,CUST-173,Faisalabad,Home,Bedsheet Set,2,3400,6800,Completed
+ORD-0326,2025-03-01,CUST-106,Faisalabad,Fashion,Sneakers,1,7000,7000,Completed
+ORD-0449,2025-03-01,CUST-089,Karachi,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0185,2025-03-03,CUST-080,Lahore,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0221,2025-03-03,CUST-045,Faisalabad,Beauty,Perfume,1,15900,15900,Completed
+ORD-0491,2025-03-03,CUST-133,Rawalpindi,Home,Table Lamp,1,19600,19600,Completed
+ORD-0347,2025-03-05,CUST-147,Islamabad,Sports,Dumbbells,1,1600,1600,Completed
+ORD-0484,2025-03-05,CUST-180,Rawalpindi,Sports,Water Bottle,1,3100,3100,Completed
+ORD-0511,2025-03-05,CUST-098,Islamabad,Sports,Cricket Bat,1,1500,1500,Returned
+ORD-0132,2025-03-06,CUST-038,Rawalpindi,Fashion,Sunglasses,1,4300,4300,Completed
+ORD-0175,2025-03-06,CUST-146,Lahore,Sports,Yoga Mat,2,11600,23200,Completed
+ORD-0294,2025-03-06,CUST-029,Rawalpindi,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0452,2025-03-06,CUST-015,Islamabad,Fashion,Sunglasses,1,4300,4300,Completed
+ORD-0434,2025-03-08,CUST-020,Islamabad,Sports,Yoga Mat,1,11600,11600,Completed
+ORD-0028,2025-03-09,CUST-050,Lahore,Fashion,Sunglasses,1,4300,4300,Completed
+ORD-0445,2025-03-09,CUST-110,Karachi,Fashion,Handbag,1,6500,6500,Completed
+ORD-0376,2025-03-11,CUST-143,Rawalpindi,Fashion,Sunglasses,1,4300,4300,Completed
+ORD-0386,2025-03-11,CUST-146,Islamabad,Home,Kitchen Organiser,1,18100,18100,Returned
+ORD-0462,2025-03-11,CUST-157,Karachi,Fashion,Cotton Kurta,3,7800,23400,Completed
+ORD-0174,2025-03-12,CUST-056,Islamabad,Beauty,Perfume,1,15900,15900,Completed
+ORD-0149,2025-03-13,CUST-030,Multan,Electronics,Smart Watch,2,3600,7200,Completed
+ORD-0313,2025-03-13,CUST-144,Karachi,Beauty,Perfume,1,15900,15900,Completed
+ORD-0402,2025-03-13,CUST-027,Karachi,Home,Kitchen Organiser,2,18100,36200,Completed
+ORD-0126,2025-03-14,CUST-026,Karachi,Sports,Water Bottle,1,3100,3100,Cancelled
+ORD-0279,2025-03-14,CUST-175,Faisalabad,Fashion,Cotton Kurta,3,7800,23400,Completed
+ORD-0088,2025-03-16,CUST-087,Islamabad,Electronics,Power Bank,2,19700,39400,Completed
+ORD-0110,2025-03-16,CUST-151,Faisalabad,Electronics,Bluetooth Speaker,1,1400,1400,Completed
+ORD-0254,2025-03-16,CUST-041,Faisalabad,Home,Kitchen Organiser,1,18100,18100,Returned
+ORD-0016,2025-03-17,CUST-117,Multan,Electronics,Bluetooth Speaker,3,1400,4200,Cancelled
+ORD-0008,2025-03-18,CUST-172,Karachi,Home,Table Lamp,1,19600,19600,Completed
+ORD-0017,2025-03-18,CUST-077,Rawalpindi,Sports,Dumbbells,1,1600,1600,Returned
+ORD-0394,2025-03-19,CUST-083,Islamabad,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0308,2025-03-22,CUST-173,Faisalabad,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0237,2025-03-23,CUST-089,Multan,Electronics,Bluetooth Speaker,2,1400,2800,Completed
+ORD-0388,2025-03-23,CUST-106,Karachi,Electronics,Bluetooth Speaker,2,1400,2800,Cancelled
+ORD-0417,2025-03-23,CUST-169,Faisalabad,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0366,2025-03-24,CUST-006,Karachi,Home,Table Lamp,1,19600,19600,Completed
+ORD-0418,2025-03-24,CUST-089,Islamabad,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0144,2025-03-25,CUST-087,Multan,Electronics,Power Bank,3,19700,59100,Returned
+ORD-0299,2025-03-25,CUST-121,Multan,Electronics,Bluetooth Speaker,1,1400,1400,Completed
+ORD-0312,2025-03-26,CUST-062,Lahore,Fashion,Handbag,2,6500,13000,Completed
+ORD-0230,2025-03-28,CUST-094,Faisalabad,Sports,Dumbbells,3,1600,4800,Completed
+ORD-0284,2025-03-28,CUST-073,Islamabad,Beauty,Perfume,2,15900,31800,Completed
+ORD-0222,2025-04-02,CUST-010,Islamabad,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0435,2025-04-03,CUST-101,Karachi,Home,Kitchen Organiser,1,18100,18100,Cancelled
+ORD-0169,2025-04-05,CUST-080,Karachi,Home,Table Lamp,1,19600,19600,Completed
+ORD-0187,2025-04-06,CUST-038,Multan,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0286,2025-04-06,CUST-004,Multan,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0369,2025-04-07,CUST-152,Multan,Beauty,Perfume,1,15900,15900,Completed
+ORD-0291,2025-04-08,CUST-080,Faisalabad,Electronics,Bluetooth Speaker,1,1400,1400,Returned
+ORD-0303,2025-04-08,CUST-077,Karachi,Beauty,Perfume,1,15900,15900,Completed
+ORD-0272,2025-04-09,CUST-174,Karachi,Home,Wall Clock,1,19700,19700,Completed
+ORD-0356,2025-04-09,CUST-173,Multan,Beauty,Lipstick,1,14700,14700,Completed
+ORD-0451,2025-04-09,CUST-060,Multan,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0091,2025-04-10,CUST-024,Islamabad,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0331,2025-04-10,CUST-104,Lahore,Beauty,Lipstick,3,14700,44100,Completed
+ORD-0379,2025-04-10,CUST-043,Karachi,Electronics,Wireless Earbuds,2,17100,34200,Completed
+ORD-0427,2025-04-10,CUST-023,Islamabad,Sports,Water Bottle,1,3100,3100,Completed
+ORD-0155,2025-04-11,CUST-053,Rawalpindi,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0069,2025-04-13,CUST-082,Multan,Sports,Yoga Mat,1,11600,11600,Completed
+ORD-0164,2025-04-14,CUST-030,Faisalabad,Sports,Dumbbells,1,1600,1600,Completed
+ORD-0269,2025-04-14,CUST-081,Rawalpindi,Beauty,Lipstick,1,14700,14700,Completed
+ORD-0431,2025-04-14,CUST-079,Lahore,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0470,2025-04-14,CUST-041,Multan,Electronics,Wireless Earbuds,1,17100,17100,Completed
+ORD-0038,2025-04-17,CUST-003,Islamabad,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0114,2025-04-17,CUST-132,Faisalabad,Electronics,Power Bank,1,19700,19700,Completed
+ORD-0364,2025-04-17,CUST-037,Faisalabad,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0510,2025-04-17,CUST-150,Multan,Sports,Yoga Mat,1,11600,11600,Completed
+ORD-0306,2025-04-18,CUST-013,Lahore,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0157,2025-04-19,CUST-170,Karachi,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0139,2025-04-20,CUST-156,Karachi,Beauty,Hair Dryer,2,3000,6000,Completed
+ORD-0159,2025-04-20,CUST-115,Multan,Home,Table Lamp,1,19600,19600,Completed
+ORD-0147,2025-04-21,CUST-121,Faisalabad,Electronics,Bluetooth Speaker,2,1400,2800,Completed
+ORD-0036,2025-04-22,CUST-150,Karachi,Sports,Cricket Bat,3,1500,4500,Completed
+ORD-0109,2025-04-22,CUST-083,Rawalpindi,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0464,2025-04-23,CUST-086,Islamabad,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0207,2025-04-26,CUST-098,Islamabad,Sports,Water Bottle,3,3100,9300,Completed
+ORD-0067,2025-04-27,CUST-115,Rawalpindi,Fashion,Sunglasses,1,4300,4300,Completed
+ORD-0302,2025-04-27,CUST-101,Lahore,Sports,Dumbbells,2,1600,3200,Completed
+ORD-0377,2025-04-27,CUST-014,Rawalpindi,Home,Table Lamp,1,19600,19600,Completed
+ORD-0385,2025-04-27,CUST-157,Lahore,Beauty,Lipstick,1,14700,14700,Completed
+ORD-0490,2025-04-27,CUST-069,Faisalabad,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0492,2025-04-27,CUST-104,Lahore,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0030,2025-04-28,CUST-061,Lahore,Fashion,Sunglasses,1,4300,4300,Completed
+ORD-0123,2025-04-28,CUST-083,Lahore,Fashion,Sneakers,1,7000,7000,Completed
+ORD-0432,2025-04-28,CUST-037,Multan,Home,Table Lamp,1,19600,19600,Completed
+ORD-0328,2025-05-01,CUST-004,Multan,Electronics,Bluetooth Speaker,1,1400,1400,Completed
+ORD-0043,2025-05-02,CUST-065,Karachi,Electronics,Wireless Earbuds,1,17100,17100,Completed
+ORD-0151,2025-05-02,CUST-026,Karachi,Beauty,Perfume,3,15900,47700,Completed
+ORD-0365,2025-05-02,CUST-025,Lahore,Beauty,Perfume,1,15900,15900,Completed
+ORD-0397,2025-05-03,CUST-167,Islamabad,Home,Bedsheet Set,2,3400,6800,Completed
+ORD-0413,2025-05-03,CUST-103,Karachi,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0032,2025-05-07,CUST-109,Rawalpindi,Sports,Water Bottle,1,3100,3100,Returned
+ORD-0095,2025-05-08,CUST-153,Islamabad,Home,Table Lamp,2,19600,39200,Completed
+ORD-0214,2025-05-08,CUST-141,Lahore,Sports,Water Bottle,1,3100,3100,Completed
+ORD-0227,2025-05-10,CUST-083,Multan,Electronics,Wireless Earbuds,1,17100,17100,Completed
+ORD-0488,2025-05-10,CUST-122,Faisalabad,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0179,2025-05-11,CUST-078,Faisalabad,Fashion,Sneakers,2,7000,14000,Completed
+ORD-0493,2025-05-12,CUST-117,Rawalpindi,Electronics,Bluetooth Speaker,2,1400,2800,Completed
+ORD-0318,2025-05-13,CUST-053,Multan,Beauty,Lipstick,1,14700,14700,Completed
+ORD-0486,2025-05-13,CUST-099,Rawalpindi,Beauty,Perfume,1,15900,15900,Completed
+ORD-0216,2025-05-14,CUST-132,Islamabad,Sports,Dumbbells,2,1600,3200,Completed
+ORD-0348,2025-05-14,CUST-127,Lahore,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0504,2025-05-14,CUST-036,Multan,Electronics,Power Bank,3,19700,59100,Completed
+ORD-0037,2025-05-15,CUST-068,Lahore,Beauty,Lipstick,1,14700,14700,Completed
+ORD-0343,2025-05-15,CUST-093,Islamabad,Electronics,Wireless Earbuds,1,17100,17100,Completed
+ORD-0256,2025-05-16,CUST-056,Multan,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0264,2025-05-16,CUST-087,Islamabad,Sports,Water Bottle,2,3100,6200,Completed
+ORD-0419,2025-05-17,CUST-031,Multan,Electronics,Bluetooth Speaker,2,1400,2800,Completed
+ORD-0170,2025-05-19,CUST-028,Faisalabad,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0476,2025-05-19,CUST-068,Multan,Beauty,Perfume,1,15900,15900,Completed
+ORD-0245,2025-05-20,CUST-051,Rawalpindi,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0135,2025-05-21,CUST-019,Multan,Beauty,Hair Dryer,3,3000,9000,Returned
+ORD-0024,2025-05-22,CUST-009,Rawalpindi,Home,Table Lamp,1,19600,19600,Completed
+ORD-0102,2025-05-22,CUST-157,Karachi,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0104,2025-05-23,CUST-075,Lahore,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0495,2025-05-24,CUST-151,Lahore,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0381,2025-05-25,CUST-141,Islamabad,Sports,Yoga Mat,1,11600,11600,Completed
+ORD-0426,2025-05-25,CUST-012,Islamabad,Beauty,Face Serum,2,23600,47200,Completed
+ORD-0031,2025-05-26,CUST-043,Islamabad,Beauty,Face Serum,3,23600,70800,Completed
+ORD-0330,2025-05-26,CUST-159,Islamabad,Sports,Cricket Bat,2,1500,3000,Completed
+ORD-0341,2025-05-26,CUST-170,Lahore,Beauty,Face Serum,2,23600,47200,Completed
+ORD-0106,2025-05-27,CUST-109,Lahore,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0143,2025-05-27,CUST-094,Islamabad,Sports,Cricket Bat,2,1500,3000,Cancelled
+ORD-0212,2025-05-27,CUST-167,Karachi,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0353,2025-05-27,CUST-163,Islamabad,Beauty,Lipstick,1,14700,14700,Completed
+ORD-0355,2025-05-27,CUST-007,Faisalabad,Beauty,Lipstick,1,14700,14700,Completed
+ORD-0439,2025-05-27,CUST-092,Lahore,Beauty,Face Serum,1,23600,23600,Returned
+ORD-0051,2025-05-28,CUST-058,Islamabad,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0084,2025-06-01,CUST-110,Faisalabad,Home,Table Lamp,1,19600,19600,Completed
+ORD-0172,2025-06-01,CUST-047,Karachi,Home,Kitchen Organiser,3,18100,54300,Completed
+ORD-0335,2025-06-01,CUST-020,Rawalpindi,Home,Table Lamp,1,19600,19600,Returned
+ORD-0339,2025-06-01,CUST-155,Faisalabad,Sports,Water Bottle,3,3100,9300,Completed
+ORD-0420,2025-06-02,CUST-148,Rawalpindi,Electronics,Power Bank,1,19700,19700,Completed
+ORD-0003,2025-06-04,CUST-109,Lahore,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0015,2025-06-04,CUST-003,Karachi,Electronics,Bluetooth Speaker,2,1400,2800,Completed
+ORD-0301,2025-06-04,CUST-097,Rawalpindi,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0373,2025-06-04,CUST-045,Lahore,Home,Table Lamp,1,19600,19600,Completed
+ORD-0443,2025-06-04,CUST-166,Faisalabad,Beauty,Lipstick,1,14700,14700,Completed
+ORD-0438,2025-06-05,CUST-041,Karachi,Home,Table Lamp,1,19600,19600,Completed
+ORD-0007,2025-06-06,CUST-098,Karachi,Home,Wall Clock,1,19700,19700,Completed
+ORD-0154,2025-06-08,CUST-170,Rawalpindi,Fashion,Cotton Kurta,1,7800,7800,Returned
+ORD-0219,2025-06-08,CUST-065,Multan,Electronics,Bluetooth Speaker,2,1400,2800,Completed
+ORD-0113,2025-06-09,CUST-170,Faisalabad,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0316,2025-06-10,CUST-151,Lahore,Sports,Dumbbells,1,1600,1600,Returned
+ORD-0517,2025-06-10,CUST-161,Faisalabad,Fashion,Sneakers,1,7000,7000,Completed
+ORD-0186,2025-06-12,CUST-136,Multan,Sports,Dumbbells,2,1600,3200,Completed
+ORD-0232,2025-06-12,CUST-009,Lahore,Sports,Dumbbells,1,1600,1600,Completed
+ORD-0372,2025-06-12,CUST-153,Rawalpindi,Beauty,Perfume,1,15900,15900,Completed
+ORD-0010,2025-06-13,CUST-084,Karachi,Electronics,Smart Watch,2,3600,7200,Completed
+ORD-0251,2025-06-13,CUST-037,Islamabad,Home,Kitchen Organiser,2,18100,36200,Completed
+ORD-0112,2025-06-14,CUST-086,Islamabad,Home,Table Lamp,2,19600,39200,Completed
+ORD-0224,2025-06-14,CUST-168,Multan,Home,Kitchen Organiser,1,18100,18100,Cancelled
+ORD-0239,2025-06-15,CUST-127,Rawalpindi,Electronics,Bluetooth Speaker,1,1400,1400,Completed
+ORD-0391,2025-06-15,CUST-104,Islamabad,Sports,Cricket Bat,1,1500,1500,Returned
+ORD-0220,2025-06-18,CUST-027,Multan,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0045,2025-06-19,CUST-029,Faisalabad,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0453,2025-06-19,CUST-179,Rawalpindi,Home,Table Lamp,2,19600,39200,Completed
+ORD-0241,2025-06-21,CUST-106,Faisalabad,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0310,2025-06-21,CUST-174,Rawalpindi,Beauty,Perfume,1,15900,15900,Completed
+ORD-0165,2025-06-22,CUST-103,Karachi,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0289,2025-06-23,CUST-085,Multan,Home,Table Lamp,1,19600,19600,Completed
+ORD-0358,2025-06-23,CUST-130,Rawalpindi,Beauty,Face Serum,2,23600,47200,Cancelled
+ORD-0487,2025-06-23,CUST-175,Multan,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0027,2025-06-26,CUST-168,Karachi,Electronics,Wireless Earbuds,1,17100,17100,Cancelled
+ORD-0360,2025-06-26,CUST-157,Lahore,Electronics,Power Bank,3,19700,59100,Completed
+ORD-0191,2025-06-27,CUST-080,Multan,Beauty,Perfume,1,15900,15900,Completed
+ORD-0400,2025-06-27,CUST-133,Faisalabad,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0383,2025-06-28,CUST-064,Faisalabad,Home,Table Lamp,1,19600,19600,Completed
+ORD-0145,2025-07-01,CUST-173,Lahore,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0429,2025-07-01,CUST-140,Islamabad,Fashion,Sneakers,1,7000,7000,Completed
+ORD-0515,2025-07-01,CUST-110,Karachi,Beauty,Perfume,3,15900,47700,Completed
+ORD-0520,2025-07-01,CUST-092,Multan,Fashion,Sneakers,3,7000,21000,Completed
+ORD-0210,2025-07-02,CUST-057,Islamabad,Beauty,Hair Dryer,3,3000,9000,Completed
+ORD-0320,2025-07-02,CUST-121,Karachi,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0363,2025-07-03,CUST-089,Multan,Electronics,Power Bank,1,19700,19700,Completed
+ORD-0401,2025-07-03,CUST-178,Lahore,Fashion,Sunglasses,1,4300,4300,Completed
+ORD-0472,2025-07-03,CUST-126,Multan,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0382,2025-07-04,CUST-139,Multan,Electronics,Power Bank,1,19700,19700,Completed
+ORD-0075,2025-07-05,CUST-152,Karachi,Sports,Yoga Mat,1,11600,11600,Cancelled
+ORD-0142,2025-07-06,CUST-034,Rawalpindi,Electronics,Bluetooth Speaker,1,1400,1400,Completed
+ORD-0311,2025-07-06,CUST-082,Faisalabad,Beauty,Perfume,1,15900,15900,Completed
+ORD-0468,2025-07-06,CUST-027,Rawalpindi,Electronics,Bluetooth Speaker,1,1400,1400,Completed
+ORD-0396,2025-07-07,CUST-113,Karachi,Beauty,Face Serum,3,23600,70800,Returned
+ORD-0447,2025-07-07,CUST-016,Rawalpindi,Electronics,Bluetooth Speaker,1,1400,1400,Completed
+ORD-0288,2025-07-08,CUST-123,Islamabad,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0338,2025-07-08,CUST-021,Islamabad,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0101,2025-07-10,CUST-116,Lahore,Beauty,Hair Dryer,2,3000,6000,Completed
+ORD-0197,2025-07-10,CUST-017,Multan,Home,Table Lamp,1,19600,19600,Completed
+ORD-0120,2025-07-11,CUST-131,Rawalpindi,Fashion,Cotton Kurta,1,7800,7800,Cancelled
+ORD-0278,2025-07-11,CUST-136,Lahore,Fashion,Sneakers,1,7000,7000,Completed
+ORD-0350,2025-07-11,CUST-028,Faisalabad,Fashion,Handbag,1,6500,6500,Completed
+ORD-0352,2025-07-11,CUST-155,Multan,Fashion,Sunglasses,1,4300,4300,Completed
+ORD-0441,2025-07-12,CUST-004,Multan,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0475,2025-07-12,CUST-068,Lahore,Electronics,Power Bank,1,19700,19700,Completed
+ORD-0340,2025-07-14,CUST-126,Rawalpindi,Fashion,Handbag,1,6500,6500,Completed
+ORD-0103,2025-07-15,CUST-045,Faisalabad,Sports,Yoga Mat,1,11600,11600,Completed
+ORD-0300,2025-07-15,CUST-166,Faisalabad,Beauty,Hair Dryer,3,3000,9000,Cancelled
+ORD-0176,2025-07-16,CUST-173,Faisalabad,Electronics,Bluetooth Speaker,1,1400,1400,Completed
+ORD-0444,2025-07-16,CUST-013,Multan,Fashion,Sunglasses,2,4300,8600,Completed
+ORD-0474,2025-07-16,CUST-021,Multan,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0200,2025-07-17,CUST-085,Islamabad,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0255,2025-07-17,CUST-128,Karachi,Home,Wall Clock,1,19700,19700,Completed
+ORD-0497,2025-07-17,CUST-166,Multan,Fashion,Sneakers,1,7000,7000,Completed
+ORD-0332,2025-07-18,CUST-168,Multan,Electronics,Wireless Earbuds,1,17100,17100,Completed
+ORD-0012,2025-07-19,CUST-036,Karachi,Fashion,Handbag,2,6500,13000,Completed
+ORD-0047,2025-07-20,CUST-171,Karachi,Electronics,Bluetooth Speaker,2,1400,2800,Completed
+ORD-0178,2025-07-20,CUST-125,Karachi,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0374,2025-07-20,CUST-047,Faisalabad,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0011,2025-07-21,CUST-146,Islamabad,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0333,2025-07-21,CUST-003,Rawalpindi,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0469,2025-07-21,CUST-024,Faisalabad,Home,Wall Clock,2,19700,39400,Completed
+ORD-0021,2025-07-22,CUST-109,Faisalabad,Fashion,Sneakers,2,7000,14000,Completed
+ORD-0240,2025-07-23,CUST-034,Rawalpindi,Sports,Yoga Mat,1,11600,11600,Completed
+ORD-0378,2025-07-23,CUST-130,Faisalabad,Beauty,Perfume,1,15900,15900,Completed
+ORD-0424,2025-07-24,CUST-168,Lahore,Beauty,Lipstick,1,14700,14700,Completed
+ORD-0282,2025-07-26,CUST-107,Multan,Fashion,Cotton Kurta,3,7800,23400,Completed
+ORD-0393,2025-07-27,CUST-017,Islamabad,Sports,Water Bottle,1,3100,3100,Completed
+ORD-0136,2025-07-28,CUST-065,Karachi,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0253,2025-07-28,CUST-037,Karachi,Electronics,Wireless Earbuds,1,17100,17100,Completed
+ORD-0499,2025-07-28,CUST-156,Islamabad,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0077,2025-08-01,CUST-072,Lahore,Beauty,Hair Dryer,2,3000,6000,Completed
+ORD-0395,2025-08-01,CUST-175,Karachi,Electronics,Wireless Earbuds,1,17100,17100,Completed
+ORD-0141,2025-08-02,CUST-161,Multan,Electronics,Wireless Earbuds,1,17100,17100,Completed
+ORD-0218,2025-08-02,CUST-018,Islamabad,Sports,Yoga Mat,1,11600,11600,Completed
+ORD-0111,2025-08-03,CUST-072,Faisalabad,Fashion,Sunglasses,1,4300,4300,Completed
+ORD-0161,2025-08-03,CUST-110,Islamabad,Electronics,Power Bank,2,19700,39400,Cancelled
+ORD-0295,2025-08-03,CUST-114,Faisalabad,Electronics,Smart Watch,2,3600,7200,Cancelled
+ORD-0399,2025-08-03,CUST-110,Karachi,Electronics,Wireless Earbuds,1,17100,17100,Completed
+ORD-0098,2025-08-04,CUST-088,Faisalabad,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0252,2025-08-04,CUST-132,Karachi,Sports,Yoga Mat,1,11600,11600,Completed
+ORD-0480,2025-08-06,CUST-009,Karachi,Sports,Dumbbells,1,1600,1600,Cancelled
+ORD-0201,2025-08-07,CUST-080,Karachi,Fashion,Sneakers,1,7000,7000,Completed
+ORD-0235,2025-08-07,CUST-115,Lahore,Fashion,Handbag,1,6500,6500,Completed
+ORD-0205,2025-08-08,CUST-061,Islamabad,Beauty,Hair Dryer,2,3000,6000,Completed
+ORD-0317,2025-08-08,CUST-055,Multan,Fashion,Cotton Kurta,2,7800,15600,Completed
+ORD-0367,2025-08-08,CUST-142,Multan,Fashion,Handbag,1,6500,6500,Completed
+ORD-0094,2025-08-09,CUST-138,Rawalpindi,Fashion,Sneakers,1,7000,7000,Completed
+ORD-0437,2025-08-09,CUST-138,Lahore,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0134,2025-08-10,CUST-066,Karachi,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0076,2025-08-11,CUST-013,Faisalabad,Home,Wall Clock,1,19700,19700,Completed
+ORD-0273,2025-08-11,CUST-077,Rawalpindi,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0050,2025-08-12,CUST-121,Karachi,Fashion,Sneakers,2,7000,14000,Completed
+ORD-0446,2025-08-14,CUST-009,Faisalabad,Sports,Dumbbells,1,1600,1600,Cancelled
+ORD-0250,2025-08-15,CUST-177,Rawalpindi,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0319,2025-08-15,CUST-092,Multan,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0436,2025-08-15,CUST-150,Lahore,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0193,2025-08-17,CUST-116,Lahore,Sports,Dumbbells,1,1600,1600,Completed
+ORD-0371,2025-08-17,CUST-118,Islamabad,Electronics,Bluetooth Speaker,1,1400,1400,Returned
+ORD-0450,2025-08-17,CUST-008,Rawalpindi,Home,Table Lamp,2,19600,39200,Completed
+ORD-0271,2025-08-18,CUST-135,Islamabad,Beauty,Hair Dryer,3,3000,9000,Completed
+ORD-0344,2025-08-18,CUST-027,Faisalabad,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0087,2025-08-19,CUST-023,Faisalabad,Home,Wall Clock,1,19700,19700,Completed
+ORD-0296,2025-08-19,CUST-015,Faisalabad,Beauty,Lipstick,1,14700,14700,Completed
+ORD-0215,2025-08-20,CUST-062,Multan,Beauty,Perfume,1,15900,15900,Completed
+ORD-0349,2025-08-20,CUST-093,Faisalabad,Home,Bedsheet Set,2,3400,6800,Completed
+ORD-0494,2025-08-20,CUST-102,Faisalabad,Electronics,Wireless Earbuds,1,17100,17100,Completed
+ORD-0285,2025-08-21,CUST-050,Karachi,Electronics,Bluetooth Speaker,1,1400,1400,Completed
+ORD-0392,2025-08-21,CUST-149,Islamabad,Electronics,Wireless Earbuds,2,17100,34200,Completed
+ORD-0059,2025-08-22,CUST-149,Faisalabad,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0065,2025-08-22,CUST-064,Rawalpindi,Electronics,Power Bank,1,19700,19700,Completed
+ORD-0079,2025-08-22,CUST-052,Karachi,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0085,2025-08-23,CUST-028,Karachi,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0107,2025-08-23,CUST-043,Faisalabad,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0225,2025-08-23,CUST-113,Rawalpindi,Beauty,Hair Dryer,3,3000,9000,Completed
+ORD-0323,2025-08-24,CUST-168,Faisalabad,Home,Kitchen Organiser,2,18100,36200,Completed
+ORD-0259,2025-08-25,CUST-142,Rawalpindi,Home,Table Lamp,1,19600,19600,Completed
+ORD-0428,2025-08-25,CUST-160,Multan,Fashion,Sunglasses,1,4300,4300,Completed
+ORD-0025,2025-08-26,CUST-034,Lahore,Sports,Water Bottle,1,3100,3100,Completed
+ORD-0039,2025-08-27,CUST-018,Islamabad,Fashion,Handbag,1,6500,6500,Completed
+ORD-0026,2025-08-28,CUST-025,Multan,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0298,2025-09-02,CUST-012,Lahore,Beauty,Hair Dryer,2,3000,6000,Cancelled
+ORD-0158,2025-09-04,CUST-068,Faisalabad,Electronics,Smart Watch,2,3600,7200,Completed
+ORD-0234,2025-09-04,CUST-007,Islamabad,Fashion,Sunglasses,1,4300,4300,Completed
+ORD-0115,2025-09-05,CUST-161,Faisalabad,Beauty,Face Serum,1,23600,23600,Cancelled
+ORD-0119,2025-09-05,CUST-107,Rawalpindi,Beauty,Perfume,1,15900,15900,Completed
+ORD-0209,2025-09-05,CUST-073,Lahore,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0243,2025-09-05,CUST-111,Karachi,Sports,Yoga Mat,2,11600,23200,Completed
+ORD-0433,2025-09-05,CUST-096,Faisalabad,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0020,2025-09-06,CUST-137,Rawalpindi,Fashion,Sneakers,1,7000,7000,Completed
+ORD-0354,2025-09-06,CUST-030,Rawalpindi,Sports,Dumbbells,1,1600,1600,Completed
+ORD-0370,2025-09-06,CUST-017,Karachi,Sports,Yoga Mat,2,11600,23200,Completed
+ORD-0089,2025-09-07,CUST-088,Multan,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0516,2025-09-07,CUST-096,Lahore,Electronics,Bluetooth Speaker,2,1400,2800,Completed
+ORD-0156,2025-09-09,CUST-001,Lahore,Home,Bedsheet Set,3,3400,10200,Completed
+ORD-0276,2025-09-09,CUST-168,Multan,Home,Wall Clock,1,19700,19700,Cancelled
+ORD-0040,2025-09-10,CUST-157,Lahore,Sports,Yoga Mat,1,11600,11600,Cancelled
+ORD-0244,2025-09-10,CUST-083,Islamabad,Fashion,Handbag,3,6500,19500,Completed
+ORD-0052,2025-09-11,CUST-090,Lahore,Sports,Water Bottle,1,3100,3100,Cancelled
+ORD-0270,2025-09-11,CUST-121,Faisalabad,Electronics,Smart Watch,1,3600,3600,Returned
+ORD-0485,2025-09-12,CUST-026,Islamabad,Electronics,Wireless Earbuds,2,17100,34200,Cancelled
+ORD-0261,2025-09-13,CUST-143,Lahore,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0274,2025-09-13,CUST-071,Faisalabad,Home,Table Lamp,1,19600,19600,Cancelled
+ORD-0477,2025-09-14,CUST-171,Rawalpindi,Electronics,Wireless Earbuds,1,17100,17100,Returned
+ORD-0478,2025-09-14,CUST-059,Multan,Sports,Yoga Mat,2,11600,23200,Returned
+ORD-0070,2025-09-15,CUST-055,Karachi,Electronics,Power Bank,1,19700,19700,Completed
+ORD-0262,2025-09-15,CUST-010,Rawalpindi,Fashion,Handbag,2,6500,13000,Completed
+ORD-0483,2025-09-15,CUST-143,Lahore,Beauty,Hair Dryer,2,3000,6000,Cancelled
+ORD-0292,2025-09-16,CUST-040,Multan,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0167,2025-09-18,CUST-096,Lahore,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0361,2025-09-18,CUST-026,Rawalpindi,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0242,2025-09-21,CUST-175,Karachi,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0387,2025-09-22,CUST-075,Karachi,Sports,Cricket Bat,3,1500,4500,Completed
+ORD-0044,2025-09-23,CUST-164,Lahore,Home,Bedsheet Set,2,3400,6800,Completed
+ORD-0293,2025-09-23,CUST-056,Rawalpindi,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0459,2025-09-23,CUST-167,Rawalpindi,Home,Bedsheet Set,2,3400,6800,Cancelled
+ORD-0122,2025-09-25,CUST-039,Faisalabad,Beauty,Perfume,1,15900,15900,Completed
+ORD-0412,2025-09-25,CUST-016,Multan,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0507,2025-09-25,CUST-121,Multan,Fashion,Handbag,2,6500,13000,Cancelled
+ORD-0192,2025-09-26,CUST-024,Lahore,Sports,Water Bottle,1,3100,3100,Completed
+ORD-0029,2025-09-27,CUST-114,Lahore,Sports,Yoga Mat,1,11600,11600,Completed
+ORD-0108,2025-10-02,CUST-070,Multan,Sports,Water Bottle,1,3100,3100,Cancelled
+ORD-0190,2025-10-02,CUST-121,Lahore,Beauty,Hair Dryer,2,3000,6000,Completed
+ORD-0315,2025-10-02,CUST-014,Karachi,Home,Wall Clock,1,19700,19700,Cancelled
+ORD-0416,2025-10-02,CUST-023,Multan,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0461,2025-10-02,CUST-001,Islamabad,Sports,Water Bottle,2,3100,6200,Completed
+ORD-0283,2025-10-04,CUST-075,Islamabad,Electronics,Wireless Earbuds,1,17100,17100,Cancelled
+ORD-0133,2025-10-05,CUST-098,Multan,Sports,Dumbbells,1,1600,1600,Completed
+ORD-0203,2025-10-05,CUST-135,Karachi,Electronics,Bluetooth Speaker,2,1400,2800,Completed
+ORD-0195,2025-10-06,CUST-064,Islamabad,Beauty,Perfume,1,15900,15900,Completed
+ORD-0054,2025-10-07,CUST-112,Multan,Sports,Yoga Mat,1,11600,11600,Completed
+ORD-0455,2025-10-07,CUST-057,Islamabad,Electronics,Power Bank,1,19700,19700,Completed
+ORD-0100,2025-10-08,CUST-031,Faisalabad,Sports,Water Bottle,1,3100,3100,Completed
+ORD-0277,2025-10-08,CUST-070,Multan,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0336,2025-10-08,CUST-037,Faisalabad,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0097,2025-10-10,CUST-164,Faisalabad,Beauty,Face Serum,2,23600,47200,Completed
+ORD-0099,2025-10-10,CUST-126,Karachi,Electronics,Wireless Earbuds,1,17100,17100,Completed
+ORD-0125,2025-10-11,CUST-127,Faisalabad,Electronics,Smart Watch,1,3600,3600,Cancelled
+ORD-0071,2025-10-13,CUST-108,Islamabad,Beauty,Face Serum,2,23600,47200,Completed
+ORD-0184,2025-10-13,CUST-023,Faisalabad,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0500,2025-10-13,CUST-056,Lahore,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0503,2025-10-13,CUST-133,Multan,Fashion,Cotton Kurta,2,7800,15600,Completed
+ORD-0053,2025-10-14,CUST-067,Islamabad,Fashion,Handbag,1,6500,6500,Completed
+ORD-0163,2025-10-14,CUST-084,Multan,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0410,2025-10-14,CUST-093,Multan,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0014,2025-10-15,CUST-041,Rawalpindi,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0183,2025-10-15,CUST-104,Islamabad,Electronics,Bluetooth Speaker,1,1400,1400,Completed
+ORD-0206,2025-10-15,CUST-121,Islamabad,Fashion,Handbag,1,6500,6500,Completed
+ORD-0033,2025-10-16,CUST-139,Rawalpindi,Electronics,Bluetooth Speaker,1,1400,1400,Completed
+ORD-0357,2025-10-16,CUST-109,Rawalpindi,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0074,2025-10-18,CUST-104,Faisalabad,Fashion,Sunglasses,2,4300,8600,Completed
+ORD-0121,2025-10-19,CUST-069,Faisalabad,Electronics,Bluetooth Speaker,2,1400,2800,Returned
+ORD-0266,2025-10-19,CUST-153,Lahore,Beauty,Hair Dryer,3,3000,9000,Completed
+ORD-0321,2025-10-19,CUST-038,Islamabad,Electronics,Bluetooth Speaker,1,1400,1400,Completed
+ORD-0162,2025-10-21,CUST-156,Multan,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0081,2025-10-22,CUST-080,Faisalabad,Electronics,Wireless Earbuds,3,17100,51300,Cancelled
+ORD-0404,2025-10-22,CUST-090,Karachi,Fashion,Sneakers,2,7000,14000,Completed
+ORD-0384,2025-10-23,CUST-031,Multan,Fashion,Sneakers,2,7000,14000,Completed
+ORD-0456,2025-10-23,CUST-046,Lahore,Home,Table Lamp,1,19600,19600,Cancelled
+ORD-0080,2025-10-24,CUST-120,Karachi,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0246,2025-10-24,CUST-165,Islamabad,Fashion,Sneakers,1,7000,7000,Cancelled
+ORD-0263,2025-10-24,CUST-036,Rawalpindi,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0309,2025-10-24,CUST-077,Multan,Home,Table Lamp,1,19600,19600,Cancelled
+ORD-0380,2025-10-24,CUST-138,Faisalabad,Home,Bedsheet Set,2,3400,6800,Completed
+ORD-0405,2025-10-24,CUST-023,Faisalabad,Electronics,Smart Watch,2,3600,7200,Completed
+ORD-0188,2025-10-25,CUST-020,Multan,Fashion,Sunglasses,1,4300,4300,Completed
+ORD-0496,2025-10-25,CUST-073,Karachi,Electronics,Power Bank,1,19700,19700,Returned
+ORD-0083,2025-10-26,CUST-176,Rawalpindi,Sports,Yoga Mat,2,11600,23200,Completed
+ORD-0498,2025-10-26,CUST-003,Islamabad,Beauty,Lipstick,1,14700,14700,Completed
+ORD-0226,2025-10-27,CUST-069,Islamabad,Electronics,Power Bank,1,19700,19700,Completed
+ORD-0322,2025-10-27,CUST-040,Rawalpindi,Fashion,Handbag,1,6500,6500,Completed
+ORD-0005,2025-10-28,CUST-021,Karachi,Sports,Cricket Bat,2,1500,3000,Completed
+ORD-0173,2025-11-01,CUST-145,Rawalpindi,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0078,2025-11-02,CUST-090,Karachi,Fashion,Cotton Kurta,2,7800,15600,Completed
+ORD-0280,2025-11-02,CUST-123,Lahore,Fashion,Handbag,1,6500,6500,Cancelled
+ORD-0217,2025-11-03,CUST-062,Islamabad,Sports,Water Bottle,1,3100,3100,Completed
+ORD-0287,2025-11-04,CUST-104,Karachi,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0198,2025-11-05,CUST-155,Islamabad,Fashion,Handbag,1,6500,6500,Cancelled
+ORD-0342,2025-11-05,CUST-022,Islamabad,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0519,2025-11-05,CUST-134,Faisalabad,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0223,2025-11-07,CUST-132,Lahore,Beauty,Perfume,1,15900,15900,Completed
+ORD-0082,2025-11-08,CUST-102,Islamabad,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0233,2025-11-09,CUST-147,Lahore,Fashion,Handbag,1,6500,6500,Completed
+ORD-0129,2025-11-10,CUST-139,Multan,Electronics,Wireless Earbuds,1,17100,17100,Returned
+ORD-0398,2025-11-10,CUST-022,Karachi,Home,Bedsheet Set,1,3400,3400,Completed
+ORD-0407,2025-11-10,CUST-156,Rawalpindi,Home,Table Lamp,2,19600,39200,Completed
+ORD-0189,2025-11-11,CUST-145,Lahore,Sports,Cricket Bat,2,1500,3000,Completed
+ORD-0146,2025-11-12,CUST-117,Karachi,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0231,2025-11-12,CUST-009,Rawalpindi,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0057,2025-11-13,CUST-076,Karachi,Sports,Dumbbells,1,1600,1600,Completed
+ORD-0249,2025-11-13,CUST-075,Lahore,Home,Wall Clock,1,19700,19700,Completed
+ORD-0389,2025-11-13,CUST-038,Rawalpindi,Home,Bedsheet Set,2,3400,6800,Completed
+ORD-0430,2025-11-13,CUST-163,Multan,Electronics,Bluetooth Speaker,1,1400,1400,Completed
+ORD-0457,2025-11-13,CUST-135,Islamabad,Home,Table Lamp,1,19600,19600,Completed
+ORD-0056,2025-11-14,CUST-081,Multan,Electronics,Bluetooth Speaker,1,1400,1400,Completed
+ORD-0304,2025-11-14,CUST-071,Lahore,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0290,2025-11-17,CUST-031,Multan,Beauty,Hair Dryer,1,3000,3000,Cancelled
+ORD-0506,2025-11-18,CUST-122,Lahore,Home,Kitchen Organiser,2,18100,36200,Completed
+ORD-0062,2025-11-19,CUST-157,Multan,Electronics,Power Bank,1,19700,19700,Completed
+ORD-0105,2025-11-19,CUST-176,Karachi,Fashion,Handbag,2,6500,13000,Completed
+ORD-0362,2025-11-19,CUST-057,Karachi,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0060,2025-11-20,CUST-044,Karachi,Electronics,Bluetooth Speaker,1,1400,1400,Completed
+ORD-0116,2025-11-20,CUST-179,Multan,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0351,2025-11-20,CUST-085,Islamabad,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0409,2025-11-20,CUST-127,Lahore,Beauty,Face Serum,1,23600,23600,Completed
+ORD-0359,2025-11-22,CUST-153,Multan,Electronics,Wireless Earbuds,2,17100,34200,Completed
+ORD-0009,2025-11-23,CUST-119,Multan,Beauty,Hair Dryer,3,3000,9000,Completed
+ORD-0063,2025-11-23,CUST-099,Lahore,Beauty,Perfume,1,15900,15900,Completed
+ORD-0090,2025-11-23,CUST-105,Lahore,Beauty,Lipstick,1,14700,14700,Completed
+ORD-0128,2025-11-23,CUST-173,Faisalabad,Sports,Water Bottle,3,3100,9300,Cancelled
+ORD-0138,2025-11-25,CUST-102,Lahore,Home,Table Lamp,1,19600,19600,Completed
+ORD-0247,2025-11-25,CUST-145,Multan,Electronics,Wireless Earbuds,1,17100,17100,Completed
+ORD-0414,2025-11-25,CUST-040,Multan,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0124,2025-11-26,CUST-082,Karachi,Beauty,Perfume,1,15900,15900,Completed
+ORD-0171,2025-11-27,CUST-144,Lahore,Sports,Yoga Mat,1,11600,11600,Completed
+ORD-0042,2025-11-28,CUST-155,Faisalabad,Fashion,Handbag,1,6500,6500,Completed
+ORD-0236,2025-11-28,CUST-116,Multan,Fashion,Sunglasses,3,4300,12900,Returned
+ORD-0168,2025-12-02,CUST-106,Rawalpindi,Home,Wall Clock,2,19700,39400,Returned
+ORD-0275,2025-12-03,CUST-089,Faisalabad,Fashion,Handbag,1,6500,6500,Completed
+ORD-0049,2025-12-04,CUST-172,Lahore,Fashion,Handbag,1,6500,6500,Completed
+ORD-0268,2025-12-04,CUST-038,Faisalabad,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0150,2025-12-05,CUST-179,Multan,Sports,Water Bottle,1,3100,3100,Cancelled
+ORD-0337,2025-12-05,CUST-174,Multan,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0512,2025-12-06,CUST-105,Faisalabad,Sports,Water Bottle,1,3100,3100,Completed
+ORD-0180,2025-12-08,CUST-111,Multan,Fashion,Sneakers,1,7000,7000,Completed
+ORD-0505,2025-12-08,CUST-010,Multan,Sports,Dumbbells,1,1600,1600,Completed
+ORD-0068,2025-12-10,CUST-125,Islamabad,Fashion,Handbag,1,6500,6500,Completed
+ORD-0118,2025-12-10,CUST-119,Islamabad,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0137,2025-12-10,CUST-098,Multan,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0048,2025-12-11,CUST-042,Faisalabad,Fashion,Sunglasses,1,4300,4300,Completed
+ORD-0448,2025-12-12,CUST-064,Faisalabad,Sports,Yoga Mat,3,11600,34800,Completed
+ORD-0127,2025-12-13,CUST-020,Islamabad,Beauty,Hair Dryer,1,3000,3000,Completed
+ORD-0458,2025-12-14,CUST-078,Faisalabad,Home,Bedsheet Set,3,3400,10200,Completed
+ORD-0465,2025-12-14,CUST-028,Faisalabad,Electronics,Wireless Earbuds,1,17100,17100,Returned
+ORD-0004,2025-12-15,CUST-092,Faisalabad,Home,Kitchen Organiser,2,18100,36200,Completed
+ORD-0489,2025-12-15,CUST-179,Islamabad,Electronics,Smart Watch,1,3600,3600,Completed
+ORD-0064,2025-12-17,CUST-109,Rawalpindi,Fashion,Sneakers,2,7000,14000,Completed
+ORD-0066,2025-12-17,CUST-153,Rawalpindi,Home,Wall Clock,1,19700,19700,Completed
+ORD-0041,2025-12-18,CUST-035,Islamabad,Home,Table Lamp,2,19600,39200,Completed
+ORD-0072,2025-12-18,CUST-077,Karachi,Beauty,Perfume,1,15900,15900,Completed
+ORD-0092,2025-12-18,CUST-122,Multan,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0324,2025-12-18,CUST-118,Rawalpindi,Fashion,Handbag,1,6500,6500,Completed
+ORD-0086,2025-12-19,CUST-134,Karachi,Home,Wall Clock,1,19700,19700,Completed
+ORD-0307,2025-12-19,CUST-036,Rawalpindi,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0334,2025-12-19,CUST-025,Lahore,Sports,Yoga Mat,1,11600,11600,Completed
+ORD-0267,2025-12-20,CUST-150,Faisalabad,Beauty,Lipstick,1,14700,14700,Completed
+ORD-0368,2025-12-20,CUST-048,Faisalabad,Fashion,Sunglasses,1,4300,4300,Cancelled
+ORD-0001,2025-12-21,CUST-056,Faisalabad,Fashion,Cotton Kurta,1,7800,7800,Completed
+ORD-0023,2025-12-21,CUST-059,Lahore,Sports,Dumbbells,1,1600,1600,Completed
+ORD-0182,2025-12-21,CUST-081,Lahore,Sports,Water Bottle,1,3100,3100,Completed
+ORD-0375,2025-12-21,CUST-109,Karachi,Fashion,Sunglasses,1,4300,4300,Cancelled
+ORD-0502,2025-12-21,CUST-164,Karachi,Home,Kitchen Organiser,1,18100,18100,Completed
+ORD-0460,2025-12-23,CUST-092,Karachi,Fashion,Sneakers,1,7000,7000,Completed
+ORD-0140,2025-12-25,CUST-163,Karachi,Fashion,Handbag,1,6500,6500,Completed
+ORD-0482,2025-12-26,CUST-038,Faisalabad,Sports,Cricket Bat,1,1500,1500,Completed
+ORD-0130,2025-12-28,CUST-024,Karachi,Beauty,Face Serum,2,23600,47200,Completed
+ORD-0265,2025-12-28,CUST-085,Lahore,Electronics,Power Bank,1,19700,19700,Completed
+ORD-0281,2025-12-28,CUST-167,Karachi,Sports,Dumbbells,1,1600,1600,Cancelled
+ORD-0415,2025-12-28,CUST-165,Karachi,Electronics,Bluetooth Speaker,1,1400,1400,Completed
+ORD-0508,2025-12-28,CUST-086,Islamabad,Electronics,Smart Watch,1,3600,3600,Completed
