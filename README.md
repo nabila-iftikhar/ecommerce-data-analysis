@@ -1,6 +1,6 @@
-# E-commerce Data Analysis
+# E-commerce Revenue Intelligence & Customer Analytics
 
-End-to-end case study: from raw orders data to SQL analysis, an Excel
+Revenue intelligence case study: from raw orders data to SQL customer analytics, an Excel
 dashboard and business recommendations — the full workflow of a data analyst.
 
 > Sample/practice data only — 520 generated orders for 2025, created for
