@@ -1,4 +1,4 @@
-# E-commerce Data Analysis — Level 5 (Advanced)
+# E-commerce Data Analysis
 
 End-to-end case study: from raw orders data to SQL analysis, an Excel
 dashboard and business recommendations — the full workflow of a data analyst.
@@ -47,6 +47,9 @@ dashboard and business recommendations — the full workflow of a data analyst.
 ## Tools
 MySQL · SQL · Microsoft Excel (pivot tables, SUMIFS/COUNTIFS, charts, slicers)
 
-*Part of my 5-project Database & Data Analyst ladder: Level 1 Excel Dashboard →
-Level 2 SQL Data Cleaning → Level 3 Student Database → Level 4 HR & Payroll →
-**Level 5 E-commerce Data Analysis**.*
+
+## Files in this repository
+
+- [`Ecommerce_Analysis.xlsx`](https://github.com/nabila-iftikhar/ecommerce-data-analysis/blob/main/Ecommerce_Analysis.xlsx) — Excel dashboard + findings (completed-revenue KPIs, city/category/month charts)
+- [`sample_ecommerce_orders.csv`](https://github.com/nabila-iftikhar/ecommerce-data-analysis/blob/main/sample_ecommerce_orders.csv) — 520 sample orders
+- [`analysis_queries.sql`](https://github.com/nabila-iftikhar/ecommerce-data-analysis/blob/main/analysis_queries.sql) — SQL KPI and revenue queries
